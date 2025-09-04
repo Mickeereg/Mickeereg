@@ -1,4 +1,19 @@
+# 👋 Hi, I'm Mikiyas Aregawi Bahre!
 
+🎓 Recent Computer Science graduate specializing in **Artificial Intelligence and Machine Learning**.  
+💻 Passionate about building **intelligent systems, scalable software, and real-world AI applications**.  
+🌍 Interested in research and innovation in **AI, ML, software engineering, and sustainable technologies**.  
+
+---
+
+## 🚀 About Me
+- 🧠 Strong foundation in **machine learning, deep learning, and data-driven systems**.  
+- 👨‍💻 Experienced in **Python, JavaScript (React, Node.js), C++, and SQL**.  
+- 📊 Hands-on with **TensorFlow, PyTorch, Scikit-learn, MongoDB, and Express.js**.  
+- 🌱 Currently exploring **Generative AI, reinforcement learning, and cloud-based AI systems**.  
+- ✨ Open to **collaborative projects, research opportunities, and internships** in AI & Data Science.  
+
+---
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mickee_reg) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mickeereg) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mikiyasaregawi2127@gmail.com) 
 
